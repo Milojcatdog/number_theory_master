@@ -1,4 +1,4 @@
-# P01 · Inducción, divisibilidad y primos (Unidades 1.1–1.2)
+# P01 · Inducción, divisibilidad y primos (Burton caps. 1–3)
 
 Pistas en [`pistas/P01.md`](pistas/P01.md).
 

@@ -1,6 +1,8 @@
-# Fase 0 · Reactivación (6–8 semanas)
+# Apoyo opcional · Reactivación de demostraciones (hasta 6–8 semanas)
 
 **Objetivo:** volver a pensar como matemático: leer y escribir demostraciones con soltura.
+
+**No es una etapa obligatoria.** El curso empieza en [Burton](../../burton/README.md). Usa esta guía si el diagnóstico lo recomienda, o por partes cuando una técnica de demostración se te resista (por ejemplo, la semana 4 si la inducción fuerte del tema 1.1 te cuesta).
 
 **Texto:** Hammack, *Book of Proof* (gratis). Alternativa: Velleman, *How to Prove It*.
 **Primero:** [diagnóstico](diagnostico.md).

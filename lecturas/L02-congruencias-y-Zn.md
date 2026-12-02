@@ -1,6 +1,6 @@
 # Lectura 2 · Congruencias: aritmética en $\mathbb{Z}/n\mathbb{Z}$
 
-*Acompaña las Unidades 1.3–1.4.*
+*Acompaña Burton caps. 4–7. Léela antes del tema 4.1.*
 
 ## 1. De la notación de Gauss a un anillo
 
@@ -45,7 +45,7 @@ $$a^m\equiv 1 \pmod n\iff \operatorname{ord}_n(a)\mid m.$$
 
 ## 6. Hacia dónde va esto
 
-| Fase 1 | Fase 2 | Fase 3+ |
+| Burton | Ireland & Rosen | Después |
 |---|---|---|
 | $\mathbb{Z}/p\mathbb{Z}$ | cuerpos finitos $\mathbb{F}_{p^n}$ | cuerpos residuales $\mathcal{O}_K/\mathfrak{p}$ |
 | $\mathbb{Z}/p^k\mathbb{Z}$ para todo $k$ | — | $\mathbb{Z}_p=\varprojlim \mathbb{Z}/p^k\mathbb{Z}$ |

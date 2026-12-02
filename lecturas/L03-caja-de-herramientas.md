@@ -1,6 +1,6 @@
 # Lectura 3 · La caja de herramientas del teórico de números
 
-*Vuelve a esta lectura muchas veces durante la Fase 1. El objetivo de la fase es que estas preguntas te salgan solas.*
+*Vuelve a esta lectura muchas veces mientras estudias Burton. El objetivo de esta etapa es que estas preguntas te salgan solas.*
 
 Ante cualquier enunciado sobre enteros, recorre esta lista:
 

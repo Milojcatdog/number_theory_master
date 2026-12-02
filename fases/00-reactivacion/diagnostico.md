@@ -32,7 +32,8 @@ Hazlo **sin libros ni internet**, en papel. No es un examen: sirve para decidir 
 
 | Resultado | Recomendación |
 |---|---|
-| A y B casi perfectas, C y D bien | Salta a la **Fase 1**; haz solo la semana 1 de la Fase 0 como calentamiento |
-| A o B con dudas | **Fase 0 completa** (6 semanas) |
-| C flojo (sobre todo series) | Fase 0 completa incluyendo el bloque de cálculo; no afecta a la Fase 1 pero sí a la 3A |
-| D flojo | Normal: es exactamente lo que enseña la Fase 1 |
+| A y B casi perfectas | Empieza Burton directamente por el [tema 1.1](../../burton/cap01/1.1-buen-orden-e-induccion.md) |
+| A o B con algunas dudas | Empieza Burton y usa la [guía de reactivación](GUIA.md) como apoyo en paralelo (1–2 h/semana) |
+| A o B con muchas dudas | Haz 3–4 semanas de la [guía de reactivación](GUIA.md) antes de Burton |
+| C flojo (sobre todo series) | No afecta a Burton; repásalo antes de la rama analítica (Apostol) |
+| D flojo | Normal: es exactamente lo que enseña Burton |

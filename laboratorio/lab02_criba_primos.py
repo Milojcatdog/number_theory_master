@@ -1,4 +1,4 @@
-"""Lab 02 · Distribución de primos (Unidad 1.2)."""
+"""Lab 02 · Distribución de primos (Burton cap. 3)."""
 from math import log
 
 from ntlib import criba

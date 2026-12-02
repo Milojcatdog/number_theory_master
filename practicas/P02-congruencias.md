@@ -1,4 +1,4 @@
-# P02 · Congruencias, CRT, Fermat y Euler (Unidades 1.3–1.4)
+# P02 · Congruencias, CRT, Fermat y Euler (Burton caps. 4, 5 y 7)
 
 Pistas en [`pistas/P02.md`](pistas/P02.md).
 

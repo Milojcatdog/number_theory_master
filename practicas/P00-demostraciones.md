@@ -1,4 +1,4 @@
-# P00 · Demostraciones (Fase 0)
+# P00 · Demostraciones (apoyo opcional)
 
 Pistas en [`pistas/P00.md`](pistas/P00.md). Marca con ★ los problemas más difíciles.
 

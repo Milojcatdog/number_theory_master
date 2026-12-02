@@ -1,4 +1,4 @@
-# P03 · Funciones aritméticas (Unidad 1.5)
+# P03 · Funciones aritméticas (Burton cap. 6)
 
 Pistas en [`pistas/P03.md`](pistas/P03.md).
 

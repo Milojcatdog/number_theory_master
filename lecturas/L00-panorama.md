@@ -37,12 +37,12 @@ Las **curvas elípticas** $y^2=x^3+ax+b$ tienen puntos racionales que forman un 
 
 ## Por qué el programa está ordenado así
 
-1. **Fase 1** te da el lenguaje (congruencias) y el instinto.
-2. **Fase 2** te muestra que las congruencias son aritmética en anillos ($\mathbb{Z}/n\mathbb{Z}$, $\mathbb{F}_q$) y que vale la pena ampliar $\mathbb{Z}$.
-3. **Fase 3** abre las tres ramas.
-4. **Fases 4–6** son especialización.
+1. **Burton** te da el lenguaje (congruencias) y el instinto.
+2. **Ireland & Rosen y el álgebra abstracta** te muestran que las congruencias son aritmética en anillos ($\mathbb{Z}/n\mathbb{Z}$, $\mathbb{F}_q$) y que vale la pena ampliar $\mathbb{Z}$.
+3. **Apostol, Marcus y Gouvêa** abren las tres ramas.
+4. **Lo demás** es especialización.
 
-Un mismo objeto reaparece en cada fase con más estructura:
+Un mismo objeto reaparece en cada etapa con más estructura:
 $$\mathbb{Z}/p\mathbb{Z}\ \longrightarrow\ \mathbb{F}_{p^n}\ \longrightarrow\ \mathcal{O}_K/\mathfrak{p}\ \longrightarrow\ \mathbb{Z}_p\ \longrightarrow\ \text{representaciones de }\operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}).$$
 
 ## Para pensar antes de empezar

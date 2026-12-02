@@ -1,4 +1,4 @@
-"""Lab 00 · Sumas de potencias y conjeturas por inducción (Fase 0).
+"""Lab 00 · Sumas de potencias y conjeturas por inducción (Burton cap. 1, tema 1.1).
 
 Objetivo: adivinar fórmulas cerradas a partir de datos y demostrarlas por inducción.
 """

@@ -1,4 +1,4 @@
-"""Lab 03 · Congruencias, CRT, Fermat y pseudoprimos (Unidades 1.3–1.4)."""
+"""Lab 03 · Congruencias, CRT, Fermat y pseudoprimos (Burton caps. 4–5)."""
 from math import gcd
 
 from ntlib import crt, es_primo, factorizar, phi

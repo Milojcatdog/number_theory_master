@@ -1,4 +1,4 @@
-# P05 · Ecuaciones diofánticas y problemas mixtos (Unidades 1.8–1.10)
+# P05 · Ecuaciones diofánticas y problemas mixtos (Burton caps. 11–12 y cierre)
 
 Pistas en [`pistas/P05.md`](pistas/P05.md).
 

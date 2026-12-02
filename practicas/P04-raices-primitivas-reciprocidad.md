@@ -1,4 +1,4 @@
-# P04 · Órdenes, raíces primitivas y reciprocidad cuadrática (Unidades 1.6–1.7)
+# P04 · Órdenes, raíces primitivas y reciprocidad cuadrática (Burton caps. 8–9)
 
 Pistas en [`pistas/P04.md`](pistas/P04.md).
 

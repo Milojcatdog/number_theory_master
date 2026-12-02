@@ -2,7 +2,9 @@
 
 Estudiar matemáticas avanzadas solo, después de años fuera de la universidad, es perfectamente posible. Lo que falla casi siempre no es la capacidad sino el método. Estas son las reglas del programa.
 
-## 1. Cada unidad tiene cinco componentes
+## 1. Cada tema tiene nueve partes
+
+La estructura de cada tema (en una frase → aterrizaje → intuición → teoría → para qué sirve → cuándo acudir → hacia dónde lleva → práctica → autoevaluación) y el orden en que conviene estudiarlo están en [`PLANTILLA-TEMA.md`](PLANTILLA-TEMA.md). Debajo de esa estructura hay cinco hábitos de trabajo:
 
 1. **Teoría** — leer con lápiz. Construir las definiciones desde su motivación: ¿qué problema resuelve esta definición?
 2. **Demostraciones** — antes de leer una prueba, intentar 10–20 minutos. Después, reconstruirla sin mirar al día siguiente.

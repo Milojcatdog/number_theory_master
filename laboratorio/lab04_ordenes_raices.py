@@ -1,4 +1,4 @@
-"""Lab 04 · Órdenes y raíces primitivas (Unidad 1.6). Datos -> patrón -> conjetura."""
+"""Lab 04 · Órdenes y raíces primitivas (Burton cap. 8). Datos -> patrón -> conjetura."""
 from math import gcd
 
 from ntlib import criba, factorizar, orden, phi, raiz_primitiva

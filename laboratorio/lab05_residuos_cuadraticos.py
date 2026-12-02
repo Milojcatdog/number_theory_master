@@ -1,4 +1,4 @@
-"""Lab 05 · Residuos cuadráticos y reciprocidad (Unidad 1.7)."""
+"""Lab 05 · Residuos cuadráticos y reciprocidad (Burton cap. 9)."""
 from ntlib import criba, jacobi, legendre
 
 P = criba(100)[1:]  # primos impares

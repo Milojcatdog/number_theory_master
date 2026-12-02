@@ -1,4 +1,4 @@
-"""Lab 01 · Algoritmo de Euclides (Unidad 1.1, Lectura L01)."""
+"""Lab 01 · Algoritmo de Euclides (Burton cap. 2, temas 2.3 y 2.4)."""
 from math import gcd
 
 from ntlib import egcd

@@ -1,55 +1,51 @@
 # Roadmap completo
 
-Cada fase tiene: **objetivo**, **prerrequisitos**, **texto guía**, **complementos**, **contenido**, **práctica** y **criterio de salida**. No pases de fase hasta cumplir el criterio de salida: es la única garantía de que la fase siguiente será legible.
+El programa tiene un **eje**: Burton, *Elementary Number Theory*. Mientras estudias Burton, otros textos entran solo cuando un tema los pide. Después de Burton, el recorrido sigue por etapas con criterio de salida: no pases a la siguiente hasta cumplirlo, porque es lo que garantiza que la siguiente se pueda leer.
 
-Detalle semana a semana en [`fases/`](fases/). Libros y enlaces en [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
+Todos los temas se estudian con la [plantilla de 9 partes](PLANTILLA-TEMA.md). Libros y enlaces en [`BIBLIOGRAFIA.md`](BIBLIOGRAFIA.md).
 
 ---
 
-## Fase 0 · Reactivación (6–8 semanas)
+## Apoyo opcional · Reactivación de demostraciones
 
-**Objetivo.** Recuperar la fluidez para leer y escribir demostraciones, y repasar lo mínimo de álgebra lineal, cálculo y conjuntos que se usa desde el día uno.
+No es una etapa obligatoria. Úsalo si el [diagnóstico](fases/00-reactivacion/diagnostico.md) muestra dudas en lógica o demostraciones, o en cualquier momento en que una técnica de prueba se te resista dentro de Burton.
 
-**Guía:** [`fases/00-reactivacion/GUIA.md`](fases/00-reactivacion/GUIA.md) · **Diagnóstico:** [`diagnostico.md`](fases/00-reactivacion/diagnostico.md)
-
-- **Texto guía:** Hammack, *Book of Proof* (gratis) o Velleman, *How to Prove It*.
-- **Contenido:** lógica y cuantificadores; técnicas de prueba (directa, contrarrecíproco, contradicción, casos, inducción simple y fuerte, buen orden); conjuntos, funciones, relaciones de equivalencia y clases; cardinalidad; repaso de álgebra lineal (espacios vectoriales, bases, determinantes) y de series (convergencia, comparación, integral).
+- **Guía:** [`fases/00-reactivacion/GUIA.md`](fases/00-reactivacion/GUIA.md) · **Texto:** Hammack, *Book of Proof* (gratis).
 - **Práctica:** [`practicas/P00-demostraciones.md`](practicas/P00-demostraciones.md).
-- **Salida:** escribes sin ayuda pruebas limpias por inducción fuerte y por contradicción; entiendes una relación de equivalencia y su conjunto cociente; resuelves el 80 % de P00.
 
 ---
 
-## Fase 1 · Teoría elemental de números (5–6 meses)
+## Fase 1 · Burton: teoría elemental de números (7–9 meses)
 
-**Objetivo.** Dominar la teoría clásica y, sobre todo, adquirir **instinto**: ante un enunciado sobre enteros, saber qué herramienta probar (factorización, congruencias, valuaciones, orden multiplicativo, descenso, CRT). Ver [`lecturas/L03-caja-de-herramientas.md`](lecturas/L03-caja-de-herramientas.md).
+**Objetivo.** Dominar la teoría clásica y, sobre todo, adquirir **instinto**: ante un enunciado sobre enteros, saber qué herramienta probar y por qué. Ese instinto se construye con la parte "cuándo acudir a esta teoría" de cada tema y con el índice [`CUANDO-USAR.md`](CUANDO-USAR.md).
 
-**Guía:** [`fases/01-elemental/GUIA.md`](fases/01-elemental/GUIA.md)
+**Guía:** [`burton/README.md`](burton/README.md), con un archivo por tema.
 
-- **Texto guía:** Burton, *Elementary Number Theory* (tu ejemplar).
-- **Alternativa/complemento:** Niven–Zuckerman–Montgomery, *An Introduction to the Theory of Numbers* (más exigente, mejores problemas); Stein, *Elementary Number Theory* (gratis, con Sage).
-- **Problemas extra:** Andreescu–Andrica–Feng, *104 Number Theory Problems*.
-
-| Unidad | Tema | Semanas |
+| Capítulo de Burton | Semanas | Texto que entra en el camino |
 |---|---|---|
-| 1.1 | Inducción, binomio, divisibilidad, mcd, Euclides, Bézout, ecuaciones lineales | 3 |
-| 1.2 | Primos, teorema fundamental, criba, infinitud de primos | 2 |
-| 1.3 | Congruencias, $\mathbb{Z}/n\mathbb{Z}$, congruencias lineales, Teorema Chino del Resto | 3 |
-| 1.4 | Fermat, Wilson, Euler, pseudoprimos, RSA | 2 |
-| 1.5 | Funciones aritméticas: $\tau,\sigma,\varphi,\mu$, inversión de Möbius, parte entera, Legendre $v_p(n!)$ | 2 |
-| 1.6 | Orden, raíces primitivas, índices, estructura de $(\mathbb{Z}/n\mathbb{Z})^\times$ | 3 |
-| 1.7 | Residuos cuadráticos, Legendre, criterio de Euler, lema de Gauss, **reciprocidad cuadrática**, Jacobi | 3 |
-| 1.8 | Ecuaciones diofánticas: ternas pitagóricas, descenso, $x^4+y^4=z^2$, sumas de dos y cuatro cuadrados | 3 |
-| 1.9 | Fracciones continuas y ecuación de Pell | 2 |
-| 1.10 | Primos especiales (Mersenne, Fermat, perfectos) y apéndice TNP | 1 |
+| 1 · Inducción y binomio | 2 | *Book of Proof* (si hace falta) |
+| 2 · Divisibilidad | 3 | — |
+| 3 · Primos | 2 | NZM / Apostol cap. 1 ($\sum 1/p$) |
+| 4 · Congruencias | 3 | Judson: anillos |
+| 5 · Fermat | 2 | Judson: grupos y Lagrange |
+| 6 · Funciones aritméticas | 2 | Apostol cap. 2 (convolución de Dirichlet) |
+| 7 · Euler | 2 | Stein: RSA |
+| 8 · Raíces primitivas | 3 | Ireland & Rosen caps. 4 y 7 (cuerpos finitos) |
+| 9 · Reciprocidad cuadrática | 3 | Ireland & Rosen caps. 5–6 (sumas de Gauss) |
+| 10 · Números perfectos | 1 | — |
+| 11 · Conjetura de Fermat | 2 | Ireland & Rosen cap. 1 ($\mathbb{Z}[i]$, $\mathbb{Z}[\omega]$) |
+| 12 · Sumas de cuadrados | 2 | Ireland & Rosen cap. 1; Marcus cap. 5 (Minkowski, adelanto) |
+| 13 · Fibonacci, fracciones continuas, Pell | 3 | Marcus cap. 5 (unidades, adelanto) |
+| Apéndice · Teorema de los números primos | 1 | Apostol cap. 4; prueba de Newman |
 
-- **Práctica:** [`practicas/P01`](practicas/) a [`P05`](practicas/) + ejercicios seleccionados de Burton + laboratorios [`laboratorio/`](laboratorio/).
-- **Salida:** (1) demuestras de memoria reciprocidad cuadrática (al menos una prueba), existencia de raíces primitivas módulo $p$, y el teorema de los dos cuadrados; (2) resuelves un problema elemental nuevo explicando por qué elegiste la herramienta; (3) examen de salida de la fase.
+- **Práctica:** listas [P01–P05](practicas/) asignadas por capítulo, ejercicios de Burton y [laboratorios](laboratorio/).
+- **Salida:** (1) demuestras de memoria la reciprocidad cuadrática (al menos una prueba), la existencia de raíces primitivas módulo $p$ y el teorema de los dos cuadrados; (2) resuelves un problema elemental nuevo explicando por qué elegiste la herramienta; (3) [examen de salida](burton/examen-salida.md).
 
 ---
 
 ## Fase 2 · Transición a la teoría moderna (7–9 meses)
 
-Dos líneas en paralelo: **álgebra abstracta** (la necesitas para todo lo que sigue) y **Ireland & Rosen**.
+Dos líneas en paralelo: **álgebra abstracta** (la necesitas para todo lo que sigue) y **Ireland & Rosen**. Parte de ambas ya la habrás visto al pasar por Burton. Aquí se estudian completas y en orden.
 
 **Guía:** [`fases/02-transicion/GUIA.md`](fases/02-transicion/GUIA.md)
 

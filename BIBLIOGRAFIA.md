@@ -4,7 +4,7 @@ Leyenda: ⭐ texto guía · ➕ complemento · 🆓 gratis y legal en línea · 
 
 > Los enlaces apuntan a las páginas de los autores o instituciones. Si un enlace cambia, busca el título + autor.
 
-## Fase 0 · Reactivación
+## Apoyo opcional · Demostraciones
 
 | | Libro | Para qué |
 |---|---|---|
@@ -13,7 +13,7 @@ Leyenda: ⭐ texto guía · ➕ complemento · 🆓 gratis y legal en línea · 
 | ➕🆓 | Jim Hefferon, *Linear Algebra* — <https://hefferon.net/linearalgebra/> | Repaso de álgebra lineal |
 | ➕ | George Pólya, *Cómo plantear y resolver problemas* | Heurística |
 
-## Fase 1 · Teoría elemental
+## Fase 1 · Burton y textos de apoyo
 
 | | Libro | Notas |
 |---|---|---|

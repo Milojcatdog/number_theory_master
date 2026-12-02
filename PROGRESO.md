@@ -1,55 +1,45 @@
 # Bitácora de progreso
 
-Actualiza este archivo cada domingo (5 minutos). Marca `[x]` solo cuando cumplas el criterio de cierre (ver [`METODO.md`](METODO.md) §8).
+Actualiza este archivo cada domingo (5 minutos). Marca un tema `[x]` solo cuando su **autoevaluación** (parte 9 de la [plantilla](PLANTILLA-TEMA.md)) salga completa sin mirar.
 
 ## Estado actual
 
 - **Inicio del programa:** 2026-12-01
-- **Fase actual:** 0 · Reactivación
-- **Próximo paso:** hacer el [diagnóstico](fases/00-reactivacion/diagnostico.md) y leer [L00](lecturas/L00-panorama.md).
-- **Material previo:** en `D:\Proyectos\MaestriaTeoriaNumeros\master_number_theory` hay un borrador anterior (texto LaTeX + notebook de divisibilidad para Burton cap. 2) que se puede reutilizar en la Unidad 1.1.
+- **Etapa actual:** Burton, capítulo 1
+- **Próximo paso:** leer [L00](lecturas/L00-panorama.md), hacer el [diagnóstico](fases/00-reactivacion/diagnostico.md) (opcional) y empezar el [tema 1.1](burton/cap01/1.1-buen-orden-e-induccion.md).
+- **Material previo:** en `D:\Proyectos\MaestriaTeoriaNumeros\master_number_theory` hay un borrador anterior (texto LaTeX + notebook de divisibilidad para Burton cap. 2) que se puede reutilizar.
 
-## Lista de control
+## Burton
 
-### Fase 0 · Reactivación
-- [ ] Diagnóstico inicial
-- [ ] Semanas 1–6 (Hammack)
-- [ ] P00 ≥ 80 %
-- [ ] Diagnóstico repetido
+- [ ] Diagnóstico (opcional)
+- [ ] **Cap. 1** · [ ] 1.1 Buen orden e inducción · [ ] 1.2 Binomio · [ ] P01 §A · [ ] lab00
+- [ ] **Cap. 2** · [ ] 2.1 División · [ ] 2.2 Mcd y Bézout · [ ] 2.3 Euclides · [ ] 2.4 Diofánticas lineales · [ ] P01 §B–C · [ ] lab01
+- [ ] **Cap. 3** · Primos · P01 §D–E · lab02
+- [ ] **Cap. 4** · Congruencias · P02 §A–C · lab03
+- [ ] **Cap. 5** · Fermat · P02 §D
+- [ ] **Cap. 6** · Funciones aritméticas · P03
+- [ ] **Cap. 7** · Euler · P02 §E
+- [ ] **Cap. 8** · Raíces primitivas · P04 §A–C · lab04
+- [ ] **Cap. 9** · Reciprocidad cuadrática · P04 §D–F · lab05
+- [ ] **Cap. 10** · Números perfectos
+- [ ] **Cap. 11** · Conjetura de Fermat · P05 §A–B
+- [ ] **Cap. 12** · Sumas de cuadrados · P05 §C
+- [ ] **Cap. 13** · Fibonacci, fracciones continuas, Pell
+- [ ] **Apéndice** · Teorema de los números primos
+- [ ] Cierre: P05 §D + examen de salida
 
-### Fase 1 · Elemental
-- [ ] 1.1 Fundamentos y divisibilidad · P01 §A–C · lab01
-- [ ] 1.2 Primos · P01 §D–E · lab02
-- [ ] 1.3 Congruencias y CRT · P02 §A–C · lab03
-- [ ] 1.4 Fermat, Wilson, Euler · P02 §D–E
-- [ ] 1.5 Funciones aritméticas · P03
-- [ ] 1.6 Raíces primitivas · P04 §A–C · lab04
-- [ ] 1.7 Reciprocidad cuadrática · P04 §D–F · lab05
-- [ ] 1.8 Diofánticas · P05 §A–C
-- [ ] 1.9 Fracciones continuas y Pell
-- [ ] 1.10 Cierre · P05 §D
-- [ ] Examen de salida
+## Después de Burton
 
-### Fase 2 · Transición
-- [ ] Bloques 1–8 (D&F + I&R caps. 1–13)
-- [ ] Ensayo: tres pruebas de reciprocidad cuadrática
-
-### Fase 3 · Pilares
+- [ ] Ireland & Rosen + álgebra abstracta
 - [ ] Variable compleja
-- [ ] 3A Apostol
-- [ ] 3B Marcus
-- [ ] 3C Gouvêa + Serre I
+- [ ] Analítica (Apostol) · [ ] Algebraica (Marcus) · [ ] p-ádica (Gouvêa + Serre I)
 - [ ] Examen tipo qualifying
-
-### Fases 4–6
-- [ ] Álgebra conmutativa
-- [ ] Rama principal: ______
-- [ ] Silverman–Tate
-- [ ] Silverman AEC
-- [ ] Área de especialización: ______
+- [ ] Rama de posgrado: ______
+- [ ] Curvas elípticas
+- [ ] Especialización: ______
 
 ## Registro semanal
 
-| Semana | Fecha | Qué estudié | Problemas resueltos | Dudas / errores corregidos |
-|---|---|---|---|---|
-| 1 | | | | |
+| Semana | Fecha | Temas estudiados | Problemas resueltos | Dudas / errores corregidos | Señales nuevas en CUANDO-USAR |
+|---|---|---|---|---|---|
+| 1 | | | | | |
